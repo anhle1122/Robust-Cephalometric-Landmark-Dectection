@@ -7,31 +7,29 @@
 
 > **A model with 94% accuracy can still make a 15mm error. This project finds out where AI fails for cleft lip and palate patients — and why.**
 
----
 
 ## 🌱 Why I Built This
 
-Growing up in rural Vietnam, I witnessed firsthand how healthcare
-disparities shape lives — where specialized care was hours away and
+Growing up in rural Vietnam, I witnessed how healthcare
+disparities shape lives - where specialized care was hours away and
 follow-up treatment was rare. When my son was born with cleft lip and
 palate, the distance between families and the care they need became
 personal.
 
 Pre-surgical planning for CLP patients depends on accurately locating
-specific landmarks on dental X-rays. AI can automate this — but how
+specific landmarks on dental X-rays. AI can automate this, but how
 reliable is it for patients like my son? And where does it fail?
 
-This project is my attempt to answer that carefully and honestly.
+This project is my attempt to answer that carefully.
 
----
 
 ## 🔬 What This Project Does
 
 A single AI model was evaluated across **three independent datasets**
 under **27 stress-test conditions** designed around CLP clinical
-scenarios — without any retraining between datasets.
+scenarios without any retraining between datasets.
 
-The goal was not to build the best model. It was to understand when
+The goal was not to build the best model but to understand when
 and how it breaks.
 
 ![Representative prediction](docs/figures/readme_overlay.png)
@@ -66,24 +64,21 @@ under a zero-shot protocol — no retraining on external data.
 
 ![Perturbation Robustness](docs/figures/readme_perturbation.png)
 
----
 
 ## 💡 What I Learned
 
-- CBAM was architecturally necessary — training without it completely collapsed to ~30mm error regardless of random seed
-- Out-of-domain data can outperform in-distribution data — and that result needs auditing before you trust it
+- CBAM was architecturally necessary because training without it completely collapsed to ~30mm error regardless of random seed
+- Out-of-domain data can outperform in-distribution data, that is why that result needs auditing before you trust it
 - Aggregate accuracy metrics hide the failure modes that matter most clinically
 
----
 
 ## ⚠️ The Finding That Surprised Me
 
 > A model with SDR@2mm = 94.1% still produced a **15.39mm error**
-> at a single landmark — nearly 8× the clinical threshold.
+> at a single landmark - nearly 8× the clinical threshold.
 
 Per-landmark auditing revealed what aggregate metrics completely hid.
 
----
 
 ## 🏗️ Project Structure
 
@@ -161,9 +156,8 @@ python scripts/run_s45_inference.py
 - [ISBI 2015](https://figshare.com/s/37ec464af8e81ae6ebbf) — CC BY-SA 4.0
 - [PKU](https://doi.org/10.6084/m9.figshare.13265471.v6) — CC BY-NC-SA
 
----
 
-## 📄 Paper
+## 📄 Upcoming Paper
 
 **Robustness Evaluation of HRNet-W32 + CBAM for Cephalometric Landmark
 Detection: A Multi-Dataset Study with Anatomically Motivated Perturbation
@@ -183,12 +177,11 @@ Anh Le, Ju Cheol Moon
 }
 ```
 
----
 
 ## 🙏 Acknowledgments
 
-- **Dr. Ju Cheol Moon** (CSULB) — thesis advisor
-- **Dr. Mohamed Omar** (Cedars-Sinai) — clinical review
+- **Dr. Ju Cheol Moon** (CSULB) - thesis advisor
+- **Dr. Mohamed Omar** (Cedars-Sinai) - clinical review
 - Aariz, ISBI 2015, and PKU dataset authors
 
 ---
