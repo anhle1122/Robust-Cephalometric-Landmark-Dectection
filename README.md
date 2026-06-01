@@ -40,17 +40,16 @@ and how it breaks.
 
 ---
 
-| Technique | What I Did | Where Else It's Used |
-|-----------|------------|----------------------|
-| **Heatmap regression** | Predicted 29 spatial probability maps from X-ray images | Human pose estimation, autonomous driving, sports analytics |
-| **Landmark detection** | Localized anatomical keypoints at sub-mm precision | Face recognition, satellite imagery, manufacturing inspection |
-| **Attention mechanisms** | Added CBAM (channel + spatial attention) to HRNet-W32 | Image classification, object detection, segmentation |
-| **Robustness evaluation** | 27-condition perturbation stress-test under distribution shift | Production ML testing, AI safety, model deployment QA |
-| **Statistical analysis** | Bootstrap CIs (10,000 resamples), McNemar's test, SHA256 verification | Any ML evaluation requiring rigorous uncertainty quantification |
-| **Failure mode auditing** | Per-landmark gross-error analysis revealing what aggregate metrics hide | Any safety-critical ML system |
+| Technique | What I Did |
+|-----------|------------|
+| **Heatmap regression** | Predicted 29 spatial probability maps from images, decoded via argmax |
+| **Landmark detection** | Localized anatomical keypoints at sub-millimeter precision |
+| **Attention mechanisms** | Integrated CBAM (channel + spatial attention) into HRNet-W32 |
+| **Robustness evaluation** | 27-condition perturbation stress-test under distribution shift |
+| **Statistical analysis** | Bootstrap CIs (10,000 resamples), McNemar's test, SHA256 verification |
+| **Failure mode auditing** | Per-landmark gross-error analysis revealing what aggregate metrics hide |
 
 **Stack:** PyTorch · NumPy · OpenCV · Matplotlib · pandas · SciPy
-
 ---
 ## 📊 Results
 
