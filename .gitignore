@@ -1,0 +1,24 @@
+# Checkpoints - released after paper acceptance
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Datasets - download separately via links in README
+data/
+datasets/
+
+# Results CSVs - released after paper submission
+results/*.csv
+
+# Paper manuscript files
+manuscript/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
